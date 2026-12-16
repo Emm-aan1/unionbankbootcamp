@@ -26,16 +26,10 @@ type Trainee = {
 };
 
 const TRAINEES: Trainee[] = [
-  { id: 1, name: "Ademola Adeshola Jennifer", track: "Virtualization", done: MODULES.length, att: 100, last: "Submitted Credit basics quiz", when: "Today" },
-  { id: 2, name: "Adesanya Ayomide Inioluwa", track: "SQL", done: MODULES.length, att: 100, last: "Led the digital channels workshop", when: "Today" },
-  { id: 3, name: "Akanni Qudus Olorunwa", track: "UI/UX", done: MODULES.length, att: 100, last: "Completed KYC and compliance module", when: "Yesterday" },
-  { id: 4, name: "Ogunjirin Oluwasotun Goodness", track: "Emotional Intelligence", done: MODULES.length, att: 100, last: "Attended customer service role-play", when: "2 days ago" },
-  { id: 5, name: "Ozigis Rabiu", track: "Banking technology", done: MODULES.length, att: 100, last: "Scored 100% on account operations test", when: "Yesterday" },
-  { id: 6, name: "Popoola Favour Taiwo", track: "Digital Analytics", done: MODULES.length, att: 100, last: "Submitted loan case study", when: "Today" },
-  { id: 7, name: "Uzama Deborah Osagie", track: "Digital Banking", done: MODULES.length, att: 100, last: "Finished fraud awareness course", when: "Today" },
-  { id: 8, name: "Stephen Alfred Joshua", track: "Compliance", done: MODULES.length, att: 100, last: "Missed Tuesday session, makeup booked", when: "3 days ago" },
+  { id: 1, name: "Adeshola Ademola", track: "Virtualization", done: MODULES.length, att: 100, last: "Submitted Credit basics quiz", when: "Today" },
+  { id: 2, name: "Ifeanyi Chidoka", track: "SQL", done: MODULES.length, att: 100, last: "Led the digital channels workshop", when: "Today" },
+  { id: 3, name: "Akomlafe Ifeoluwa Anthony", track: "UI/UX", done: MODULES.length, att: 100, last: "Completed KYC and compliance module", when: "Yesterday" },
   { id: 9, name: "Olugbade Tomisin Marvelous", track: "Retail Banking", done: MODULES.length, att: 100, last: "Posted capstone proposal draft", when: "Yesterday" },
-  { id: 10, name: "Olo Favour Sylvester", track: "Project Management", done: MODULES.length, att: 100, last: "Joined mobile banking lab", when: "2 days ago" },
 ];
 // -----------------------------------------
 
